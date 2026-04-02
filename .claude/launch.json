@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "app-reviews",
+      "runtimeExecutable": "/Users/danielhossa/.nvm/versions/node/v24.9.0/bin/node",
+      "runtimeArgs": ["node_modules/.bin/next", "dev", "-p", "3001"],
+      "port": 3001
+    }
+  ]
+}
